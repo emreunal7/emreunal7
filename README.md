@@ -1,14 +1,13 @@
 <div align="center">
 
 # Emre Ünal
-###  **Software Programmer & Systems Developer**
-*Yazılım & Bilgisayar Programcısı*
+### **Software Developer**
 
 ---
 
 <div style="border-left: 3px solid #30363d; padding-left: 12px; display: inline-block; text-align: center;">
   
-### ⚡ **Engineering system architectures, physical & cloud server operations, and backend automation pipelines.**
+###  **Engineering system architectures, physical & cloud server operations, and backend automation pipelines.**
 *Fiziksel sunucu/ağ altyapılarından backend servislerine, asenkron otomasyonlardan kurumsal yazılımlara uçtan uca sistemler geliştiriyorum.*
 
 </div>
@@ -21,11 +20,11 @@
 
 <div style="border-left: 4px solid #30363d; padding-left: 15px; margin: 10px 0;">
 
-🇬🇧 **Software Programmer** at **Sözcü & Tavır & Korkusuz**. Beyond core IT operations, I architect back-end workflows, engineer automation pipelines, and build custom internal software solutions. Currently pursuing my degree in Computer Programming at **İstanbul Kültür Üniversitesi**. My daily workflow involves developing various back-end services, creating system automations, building internal tools, and deploying scalable projects via GitHub.
+🇬🇧 **Software Developer** at **Sözcü & Tavır & Korkusuz**. Beyond core IT operations, I architect back-end workflows, engineer automation pipelines, and build custom internal software solutions. Currently pursuing my degree in Computer Programming at **İstanbul Kültür Üniversitesi**. My daily workflow involves developing various back-end services, creating system automations, building internal tools, and deploying scalable projects (private) via GitHub.
 
 <br>
 
-🇹🇷 **Sözcü & Tavır & Korkusuz** bünyesinde **Yazılımcı / Bilgisayar Programcısı** olarak görev yapıyorum. IT operasyonlarının ötesinde; süreçleri hızlandıran otomasyon yazılımları geliştiriyor, backend iş akışları tasarlıyor ve özel kurum içi çözümler üretiyorum. Aynı zamanda **İstanbul Kültür Üniversitesi**'nde Bilgisayar Programcılığı eğitimime devam ediyorum. Günlük geliştirme süreçlerimde çeşitli backend servisleri kodlamak, sistem otomasyonları oluşturmak, kurum içi araçlar tasarlamak ve projeleri GitHub üzerinden yayınlamak yer alıyor.
+🇹🇷 **Sözcü & Tavır & Korkusuz** bünyesinde **Yazılım Uzmanı** olarak görev yapıyorum. IT operasyonlarının ötesinde; süreçleri hızlandıran otomasyon yazılımları geliştiriyor, backend iş akışları tasarlıyor ve özel kurum içi çözümler üretiyorum. Aynı zamanda **İstanbul Kültür Üniversitesi**'nde Bilgisayar Programcılığı eğitimime devam ediyorum. Günlük geliştirme süreçlerimde çeşitli backend servisleri kodlamak, sistem otomasyonları oluşturmak, kurum içi araçlar tasarlamak ve projeleri (özel) GitHub üzerinden yayınlamak yer alıyor.
 
 </div>
 
@@ -71,33 +70,64 @@
 
 ### 🚀 What I Build / Neler Geliştiriyorum
 
+
+
 > Most of this lives in private/corporate repositories — so here's what it does, rather than a link. 
+
 > *Bu çalışmaların çoğu özel/kurumsal repolarda; o yüzden link yerine ne yaptıklarını anlatıyorum.*
 
+
+
 🎧 **IT-Line — In-House Desktop Helpdesk & Remote Support Ecosystem** 
+
 <br>
+
 🇬🇧 A client-server corporate desktop application enabling company employees to effortlessly submit IT support tickets with real-time screen captures and voice memos, featuring embedded RustDesk integration for instant remote desktop assistance.
+
 <br>
+
 <br>
+
 🇹🇷 Şirket çalışanlarının anlık ekran görüntüleri ve ses kayıtlarıyla hızlıca IT destek talebi oluşturabildiği, yerleşik RustDesk entegrasyonu sayesinde BT ekibinin tek tıkla uzak masaüstü bağlantısı kurmasını sağlayan istemci-sunucu mimarili masaüstü uygulaması.
+
+
 
 `Python` • `PyQt6` • `SQL` • `RustDesk`
 
+
+
 ⚙️ **AutoSync — Automated Media Processing & Audio-Text Synchronization Pipeline**
+
 <br>
+
 🇬🇧 An asynchronous media automation pipeline designed to ingest, process, and align broadcast audio streams with textual transcription data in real time, accelerating newsroom publishing cycles through AI-driven speech recognition, automated file monitoring, and background media orchestration.
+
 <br>
+
 <br>
+
 🇹🇷 Yayın ve haber merkezi iş akışlarındaki ses akışlarını yapay zekâ destekli konuşma tanıma modelleriyle metin verilerine dönüştürüp senkronize eden, dosya dizinlerini arka planda asenkron olarak izleyerek sayfa ve medya üretim süreçlerini otomatik ve sıfır gecikmeyle hızlandıran veri işleme hattı.
+
+
 
 `Python` • `AsyncIO` • `OpenAI Whisper` • `FFmpeg` • `Watchdog`
 
 
+
+
+
 🔹 **NEXUS — Enterprise IT Asset & Internal Helpdesk Suite**
+
 <br>
+
 🇬🇧 A private enterprise web platform built for internal IT departments to streamline peer-to-peer ticketing and task delegation, manage end-to-end hardware asset lifecycles, handle employee equipment assignments with printable handover protocols, and maintain a secure corporate knowledge base containing server credentials and documentation.
+
 <br>
+
 <br>
+
 🇹🇷 BT (IT) departmanlarının teknik arızaları ve görevleri ekip içinde birbirine atayarak takip edebildiği, donanım envanterinin tüm yaşam döngüsünü yönettiği, resmi tutanak çıktılı personel zimmet süreçlerini yürüttüğü; sunucu, şifre kasası ve dahili dokümanları barındıran kurumsal bilgi bankasını tek merkezde toplayan kapalı kaynak web platformu.
+
+
 
 `Next.js 16` • `TypeScript` • `Prisma` • `PostgreSQL` • `Tailwind CSS v4` • `Framer Motion` • `JWT`
