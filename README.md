@@ -12,9 +12,9 @@ Working across server infrastructure, backend services, and internal automation 
 
 ## About / Hakkımda
 
-**EN** — I work on the software and IT side at **Sözcü & Tavır & Korkusuz** while studying Computer Programming at **İstanbul Kültür Üniversitesi**. Alongside day-to-day server and infrastructure tasks, I build practical internal tools, backend services, and workflow automations that solve real operational bottlenecks for our teams.
+**EN** — I work as a Software Specialist within the IT team at **Sözcü & Tavır & Korkusuz**, while studying Computer Programming at **İstanbul Kültür Üniversitesi**. Alongside hands-on IT work and setting up physical/virtual servers, I build internal desktop tools, web panels, and backend automations used across the company.
 
-**TR** — **Sözcü & Tavır & Korkusuz** bünyesinde yazılım ve IT tarafında çalışıyor, aynı zamanda **İstanbul Kültür Üniversitesi** Bilgisayar Programcılığı bölümünde eğitimime devam ediyorum. Günlük sunucu ve sistem işlerinin yanında, ekip içi işleri hızlandıran masaüstü araçlar, otomasyon servisleri ve web uygulamaları geliştiriyorum.
+**TR** — **Sözcü & Tavır & Korkusuz** IT ekibinde **Yazılım Uzmanı** olarak çalışıyor, aynı zamanda **İstanbul Kültür Üniversitesi** Bilgisayar Programcılığı bölümünde eğitimime devam ediyorum. Sunucu kurulumları ve günlük IT operasyonlarının yanı sıra, şirket içinde aktif kullanılan masaüstü araçlar, web panelleri ve otomasyon yazılımları geliştiriyorum.
 
 ---
 
