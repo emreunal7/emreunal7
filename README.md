@@ -12,9 +12,9 @@ Working across server infrastructure, backend services, and internal automation 
 
 ## About / Hakkımda
 
-**EN** — Software Developer at **Sözcü & Tavır & Korkusuz**, currently studying Computer Programming at **İstanbul Kültür Üniversitesi**. Alongside day-to-day IT and server operations, I build internal tools, backend services, and workflow automations, managing our private repositories on GitHub.
+**EN** — **Software Developer** at **Sözcü, Korkusuz & Tavır**, currently studying Computer Programming at **İstanbul Kültür Üniversitesi**. I build backend services, web platforms, desktop applications, and AI-assisted workflow automations using Python, Node.js, and TypeScript (Next.js / React), while also taking part in server setups and day-to-day infrastructure operations. Most of my active projects live in private repositories on GitHub.
 
-**TR** — **Sözcü & Tavır & Korkusuz** IT ekibinde **Yazılım Uzmanı** olarak çalışıyor, aynı zamanda **İstanbul Kültür Üniversitesi** Bilgisayar Programcılığı bölümünde eğitimime devam ediyorum. Günlük IT ve sunucu operasyonlarının yanı sıra kurum içi araçlar, backend servisleri ve iş akışı otomasyonları geliştiriyor, projeleri özel GitHub depoları üzerinden yönetiyorum.
+**TR** — **Sözcü, Korkusuz ve Tavır** bünyesinde **Yazılım Uzmanı** olarak çalışıyor, aynı zamanda **İstanbul Kültür Üniversitesi** Bilgisayar Programcılığı bölümünde eğitimime devam ediyorum. Python, Node.js ve TypeScript (Next.js / React) ile backend servisleri, web platformları, masaüstü uygulamaları ve yapay zekâ destekli otomasyonlar geliştiriyor; bunun yanında sunucu kurulumları ve altyapı süreçlerinde de yer alıyorum. Üzerinde çalıştığım projelerin büyük kısmı özel GitHub depolarında bulunuyor.
 
 ---
 
